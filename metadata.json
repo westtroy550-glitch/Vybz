@@ -1,0 +1,6 @@
+{
+  "name": "VYBZ",
+  "description": "Social platform for short-form video reels, editorial photography, and real-time creator chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
